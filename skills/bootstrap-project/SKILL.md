@@ -84,7 +84,7 @@ From `templates/` in this skill directory:
    (one Verification norm, one Dependency policy — never one per template), keep only
    interview-confirmed or repo-verified lines, drop empty sections and never render an
    Interview add-ons section. No placeholder residue, no "N/A" sections.
-2. `CLAUDE.md` from `templates/CLAUDE.md` — the `@AGENTS.md` import plus only
+2. `CLAUDE.md` from `templates/CLAUDE.shim.md` — the `@AGENTS.md` import plus only
    Claude-specific deltas (usually none at bootstrap).
 3. If MCP servers were requested: `.mcp.json` from `templates/mcp.json` (env-var
    references only) and, if the user also uses Codex here, `.codex/config.toml` from
