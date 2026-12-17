@@ -1,6 +1,6 @@
 {
   "name": "farmisen-skills",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "farmisen's agent skills: bootstrap-project (interview-driven AGENTS.md + CLAUDE.md generation and migration) and create-issue (epic/ticket issue format filed on GitHub Issues, Linear or Bugzilla).",
   "author": {
     "name": "farmisen",
