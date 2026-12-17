@@ -1,7 +1,7 @@
 {
   "name": "farmisen-skills",
-  "version": "0.3.0",
-  "description": "farmisen's agent skills. Currently: bootstrap-project - interview-driven AGENTS.md/CLAUDE.md generation and migration.",
+  "version": "0.4.0",
+  "description": "farmisen's agent skills: bootstrap-project (AGENTS.md/CLAUDE.md generation and migration) and create-issue (epic/ticket issues on GitHub, Linear or Bugzilla).",
   "author": {
     "name": "farmisen",
     "url": "https://github.com/farmisen"
@@ -13,7 +13,8 @@
     "skills",
     "agents-md",
     "bootstrap",
-    "project-setup"
+    "project-setup",
+    "issues"
   ],
   "skills": "./skills/"
 }

@@ -26,6 +26,17 @@ under `docs/dev-journal/`. A **refresh mode** handles the recurring job: verifyi
 claim in an existing config against the repo (CI alignment included) and proposing only
 the drift repairs, guided by a generation stamp in the file's footer.
 
+### create-issue
+
+Writes issues in one fixed format: an **epic** frames a feature area (How it works /
+Plan / Out of scope / Open questions), and a **ticket** is one piece of work under it
+(Summary / Requirements / Acceptance criteria / Developer verification). It drafts
+everything in a tracker-neutral form, checks the draft against the format's rules, shows
+it to you, and files it only after you approve. It then sets the tracker's own parent and
+dependency links: sub-issues and blocked-by on **GitHub**, parent issues or Projects plus
+relations on **Linear**, and `[meta]` bugs, Blocks / Depends on and the User Story field
+on **Bugzilla**. A project's own `docs/issue-format.md` overrides the bundled format.
+
 ## Install
 
 Claude Code (plugin, auto-updating):
@@ -43,7 +54,7 @@ included for Codex's plugin system as it matures.
 
 ## Plugins in this marketplace
 
-- **farmisen-skills** — the skills (bootstrap-project, ...)
+- **farmisen-skills** — the skills (bootstrap-project, create-issue)
 - **elixir-lsp** — ElixirLS code-intelligence wiring (requires `brew install elixir-ls`)
 
 ## License

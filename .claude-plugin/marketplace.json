@@ -9,7 +9,7 @@
     {
       "name": "farmisen-skills",
       "source": "./",
-      "description": "Skills for coding agents. Currently: bootstrap-project - interview-driven AGENTS.md/CLAUDE.md generation and migration.",
+      "description": "Skills for coding agents: bootstrap-project (interview-driven AGENTS.md/CLAUDE.md generation and migration) and create-issue (epic/ticket issues on GitHub, Linear or Bugzilla).",
       "category": "engineering",
       "keywords": [
         "skills",
